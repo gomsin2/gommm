@@ -1232,12 +1232,12 @@ body.wm-screen #printWm{display:grid}
         jobs:{"특기":["전술통신장비운용/정비","이동통신장비운용/정비","휴대용유도무기운용/정비","무선전송","C4i운용/정비","M/W장비운용/정비"]},
         phone:[["후반기 이동 당일","폰 안 줌 · 이동한 주 금요일 저녁부터 배부"],["평일","18:20 ~ 19:50 (일과 후)"],["주말","09:00 ~ 19:50"],["일요일","16:30 ~ 17:30 대청소 (사용 어려움)"],["참고","상황에 따라 조금 일찍 제출하기도 해요"]],
         visit:[["면회·외출","없음"]],link:"https://namu.wiki/w/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0"}],
-      ["육군종합군수학교",{period:"2~5주",letter:[["보내기","불가능"],["받기","불가능"]],
+      ["육군종합군수학교",{period:"2~5주",letter:[["보내기","불가능"],["받기","불가능"],["참고","부대 내 군장점(PX)에서 구매한 물품만 택배로 보낼 수 있어요"]],
         jobs:{"병참":["조리병 (3주)","편성보급","지원보급","연료관리"],
           "수송":["항만운영","지게차운전","차륜형장갑차","차량부대정비","크레인 운전","전장이동통제","견인차량운전","구난차량운전"],
           "병기 (2~4주까지 다양)":["화생방장비정비","차량정비","유선장비정비","무선장비정비","공병장비정비","발전기정비","장비수리부속공구보급","의무장비정비","광학감시장비정비","전차정비","탄약관리","총기정비","화포정비","자주포정비","장갑차정비","로켓정비"]},
         phone:[["후반기 이동 당일","폰 안 줌 · 이동 다음날부터 휴대폰 배부"],["평일","18:30 ~ 20:30"],["주말","09:30 ~ 20:30"],["참고","보직마다 조금씩 달라요. 첫 주 연락 시간을 보면 가장 정확해요"]],
-        visit:[["면회외출","가능"],["외출시간","10:30 ~ 18:30"],["복귀","30분 전에 복귀 장소 도착 권장"]],
+        visit:[["면회외출","가능"],["날짜","자대 이동 하루 전날"],["위병소 입장","08:50부터 가능"],["면회 접수","행정안전실"],["접수 시 제출","병과특기, 교육생 이름과 교번"],["외출시간","10:00 ~ 16:00"],["외출 범위","대전 · 계룡 · 세종"],["복귀","15:30까지"],["직계가족","필수"],["준비물","신분증 필수 · 부모님이 아닌 가족일 경우 가족관계증명서 필수"],["군장점(PX)","면회실 내부 군장점 이용 가능"]],
         // 보직별로 다른 내용
         byJob:{"전장이동통제":{visit:[["면회·외출","불가능"]]}}}]
     ]],
@@ -1268,7 +1268,7 @@ body.wm-screen #printWm{display:grid}
         phone:[["후반기 이동 당일","이동 후 10분 정도 안부 연락 가능"],["평일","18:00 ~ 20:00"],["주말","08:00 ~ 20:00"]],
         visit:[["직계가족 동반","면회외출 08:30~20:00"],["직계가족 없이","면회만 가능 09:00~17:30"],["날짜","1주차·2주차 주말 중 1회 선택"],["신청","1주차 수요일"],["외출 범위","장성 내에서만 가능"],["준비물","신분증 필수"],["참고","훈련기간 중 면회나 외출 중 1번만 가능"]],
         notes:["면회장 내 흡연 금지","복귀 시간은 위병소가 아니라 생활관 도착 기준이라 여유 있게 복귀하기"]}],
-      ["육군공병학교",{period:"2주 · 굴착기 3주",letter:[["보내기","불가능"],["받기","불가능"],["참고","공병학교 내 군장점(PX)에서 산 물품만 롯데택배로 배송 가능"]],
+      ["육군공병학교",{period:"2주 · 굴착기 3주",letter:[["보내기","불가능"],["받기","불가능"]],
         jobs:{"2주":["장애물운용 E (폭파)","장애물운용 M (지뢰)","소방장비"],"3주":["굴착기 (다목적굴착기운전 · 굴착기운용)"]},
         phone:[["평일","일과 후 19:00 ~ 20:50"],["주말","08:00 ~ 20:50"],["연등","특별한 날 아니면 없어요"]],
         visit:[["면회 · 외출","주말 가능 · 둘 중 하나만 선택"],["날짜","1주차 주말 · 토·일 중 선택"],["동반","직계가족 필수"],["외출 시간","09:00 ~ 16:30"]],
@@ -1359,7 +1359,7 @@ body.wm-screen #printWm{display:grid}
      box.lastElementChild.appendChild(n)}
     // 모든 후반기: 수료식은 훈련병끼리만 (외부인 참석 불가)
     // 기계화학교: 교육 주수에 맞춰 날짜 안내 (3주 → 1·2주차 주말 중 택1, 2주 → 1주차 주말)
-    const vis=(o.visit||[]).map(r=>Array.isArray(r)&&r[0]==="날짜"&&st.after==="육군기계화학교"&&dA&&dA.aft?["날짜",(dA.aft.wk>=3?"1주차·2주차 주말 중 1회 선택":"1주차 주말 중 1회")+" ("+dA.aft.wk+"주 교육)"]:r);
+    const vis=(o.visit||[]).map(r=>Array.isArray(r)&&r[0]==="날짜"&&st.after==="육군종합군수학교"&&dA&&dA.aft?["날짜","자대 이동 하루 전날 · "+fmt(add(dA.aft.end,-1))]:r).map(r=>Array.isArray(r)&&r[0]==="날짜"&&st.after==="육군기계화학교"&&dA&&dA.aft?["날짜",(dA.aft.wk>=3?"1주차·2주차 주말 중 1회 선택":"1주차 주말 중 1회")+" ("+dA.aft.wk+"주 교육)"]:r);
     sec("2. 면회 · 외출",vis.length?vis:NOINFO,"fixed");
     {const cap=box.lastElementChild&&box.lastElementChild.querySelector(".aicap");   // 제목 옆 '! 확인사항' → 면회·외출·외박 뜻 팝업
      if(cap){const q=document.createElement("button");q.type="button";q.className="qinfo vterm";q.dataset.open="visitTerms";q.textContent="! 확인사항";cap.appendChild(q);
@@ -1370,6 +1370,8 @@ body.wm-screen #printWm{display:grid}
     {const kta=/카투사/.test(st.after||""),A=dA&&dA.aft;
      const rows=[["수료식","훈련병들끼리만 진행 · 가족·곰신 등 외부인 참석 불가"]];
      if(kta)rows.push(["라이브 방송","없어졌어요"]);
+     // 종합군수학교: 면회외출(자대 이동 하루 전날) 전날 화요일에 수료식
+     if(st.after==="육군종합군수학교"&&A)rows.push(["수료식 날짜",((st.job||"").split("|").pop()==="전장이동통제"?"자대 이동 이틀 전 화요일":"면회외출 전날 화요일")+" · "+fmt(add(A.end,-2))]);
      if(A)rows.push(["전속부대 이동",(kta?"KTA 수료식날 자대로 이동":"후반기 수료일에 전속부대(자대)로 이동")+(A.carDay?"":" · "+fmt(A.end))]);
      rows.push(["이동 시간","이동하는 부대(위치)에 따라 달라요"],["이동 방법","이동 담당 간부와 함께 기차나 버스로 이동해요"]);
      sec("5. 수료식 · 전속부대 이동",rows,"fixed")}
@@ -1604,6 +1606,9 @@ body.wm-screen #printWm{display:grid}
     if(st.after==="육군기계화학교"){const sat=add(mondayOf(d.aft.start),7+5);if(add(sat,1)>d.aft.end)return null;
       const sat2=add(sat,7),has2=add(sat2,1)<=d.aft.end;   // 1주차·2주차 주말 중 1회 선택
       return {a:sat,b:add(sat,1),a2:has2?sat2:null,b2:has2?add(sat2,1):null,t:"면회외출 (택1)",kd:has2?"면회외출 (기계화학교 1·2주차 주말 중 1회)":"면회외출 (기계화학교 1주차 주말 중)",apply:add(mondayOf(d.aft.start),7+2),applyKd:"면회외출 신청 (기계화학교 1주차 수요일)"}}
+    // 육군종합군수학교: 자대 이동 하루 전날 면회외출 (전장이동통제는 불가)
+    if(st.after==="육군종합군수학교"){if((st.job||"").split("|").pop()==="전장이동통제")return null;const day=add(d.aft.end,-1);if(day<=d.aft.start)return null;
+      return {a:day,b:null,t:"면회외출",kd:"면회외출 (종합군수학교 · 자대 이동 하루 전날)"}}
     // 육군공병학교: 1주차 주말 토·일 중 택1
     if(st.after==="육군공병학교"){const sat=add(mondayOf(d.aft.start),7+5);if(add(sat,1)>d.aft.end)return null;
       return {a:sat,b:add(sat,1),t:"면회외출 (토·일 중 택1)",kd:"면회외출 (공병학교 1주차 주말 토·일 중 택1)"}}
@@ -2092,12 +2097,16 @@ body.wm-screen #printWm{display:grid}
   const CHO="ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
   const choOf=t=>[...t].map(c=>{const n=c.charCodeAt(0)-0xAC00;return n>=0&&n<11172?CHO[Math.floor(n/588)]:c}).join("");
   function jobSearch(){
-    const q=$("jobQ").value.trim().toLowerCase().replace(/\s+/g,""),ul=$("jobHits");ul.innerHTML="";
+    const nz=t=>t.toLowerCase().replace(/[\s\-·/()]+/g,"");   // 띄어쓰기·하이픈 등 무시 (k9 = K-9)
+    const q=nz($("jobQ").value.trim()),ul=$("jobHits");ul.innerHTML="";
     if(!q){ul.hidden=true;return}
     const isCho=/^[ㄱ-ㅎ]+$/.test(q);
     const opts=[...$("job").options].filter(o=>o.value&&o.value!==NONE&&o.value!==CUSTOM);
-    const hits=opts.filter(o=>{const lab=(o.parentNode.label?o.parentNode.label+" ":"")+o.textContent;const k=lab.toLowerCase().replace(/\s+/g,"");
-      return k.includes(q)||(isCho&&choOf(k).includes(q))}).slice(0,30);
+    // 정확히 같은 이름 → 이름이 검색어로 시작 → 이름에 포함 → 병과 이름·초성으로만 맞음 순서
+    const score=o=>{const t=nz(o.textContent),k=nz((o.parentNode.label||"")+o.textContent);
+      if(t===q)return 0;if(t.startsWith(q))return 1;if(t.includes(q))return 2;if(k.includes(q))return 3;
+      if(isCho){const c=choOf(t);if(c===q)return 4;if(c.startsWith(q))return 5;if(c.includes(q))return 6;if(choOf(k).includes(q))return 7}return 9};
+    const hits=opts.map((o,i)=>({o,i,s:score(o)})).filter(x=>x.s<9).sort((a,b)=>a.s-b.s||a.i-b.i).map(x=>x.o).slice(0,30);
     if(!hits.length){const li=document.createElement("li");li.className="none";li.textContent="찾는 보직이 없어요. 목록에서 직접 입력을 골라 적어 주세요.";ul.appendChild(li)}
     hits.forEach(o=>{const li=document.createElement("li");const b=document.createElement("button");b.type="button";
       const g=document.createElement("small");g.textContent=o.parentNode.label||"";b.append(o.textContent,g);
@@ -2107,7 +2116,10 @@ body.wm-screen #printWm{display:grid}
     ul.hidden=false;
   }
   $("jobQ").addEventListener("input",jobSearch);
-  $("jobQ").addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();const b=$("jobHits").querySelector("button");if(b)b.click()}if(ev.key==="Escape"){$("jobQ").value="";jobSearch()}});
+  // 엔터: 한글 입력이 끝난 뒤의 검색어로 다시 찾고 맨 위(가장 잘 맞는) 보직을 선택
+  const pickFirstJob=()=>{jobSearch();const b=$("jobHits").querySelector("button");if(b)b.click()};
+  $("jobQ").addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();
+      if(ev.isComposing||ev.keyCode===229){$("jobQ").addEventListener("compositionend",()=>setTimeout(pickFirstJob,0),{once:true});setTimeout(pickFirstJob,60)}else pickFirstJob()}if(ev.key==="Escape"){$("jobQ").value="";jobSearch()}});
   f.addEventListener("input",ev=>{
     const t=ev.target;if(t.id==="jobQ")return;st.example=false;
     if(t.id==="pr"){st.pr=t.checked;mview=null}
@@ -2466,8 +2478,13 @@ body.wm-screen #printWm{display:grid}
     "3":{title:"3수송교육연대",rows:[
       ["교육대 위치",["상색 · 1교육대 (1·2·3중대)","하색 · 2교육대 (4·5중대)"]],
       ["주소",["상색 · 가평읍 가화로 443-9 위병소","하색 · 달천벚꽃길 257-96 위병소"]]]}};
+  // 학교별 주소 안내 (같은 지역의 다른 학교와 다를 때)
+  const SCHOOL_ADDR={"육군종합군수학교":{title:"종합군수학교",rows:[
+      ["주소",["대전 유성구 자운로 220-1"]],
+      ["내비 검색",["국군대전병원"]],
+      ["대중교통",["대전역 또는 대전복합버스터미널에서 버스","국방지형정보단 정류장 하차"]]]}};
   function openAddr(loc){const m=$("addrBox");document.body.appendChild(m);
-    let A=LOC_ADDR[loc];
+    let A=SCHOOL_ADDR[st.after]||LOC_ADDR[loc];
     if(/수송교육연대/.test(st.after||"")){A=st.transNo?TRANS_ADDR[st.transNo]:null;
       if(!A){$("addrTitle").textContent="주소지 안내 ("+(st.transNo?st.transNo+"수송교육연대":"수송교육연대")+")";const ul=$("addrList");ul.innerHTML="";const li=document.createElement("li");const b=document.createElement("b");b.textContent="주소";const sp=document.createElement("span");
         sp.textContent=st.transNo?"아직 정리된 주소 정보가 없어요. 곧 업데이트할게요!":"1·2·3 수송교육연대 위치가 모두 달라요. 위에서 수송교육연대(1·2·3)를 먼저 골라 주세요.";li.append(b,sp);ul.appendChild(li);m.hidden=false;$("addrClose").focus();return}}
