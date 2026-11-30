@@ -146,7 +146,7 @@ body{min-height:100vh;background-attachment:scroll}
 .aicap .qinfo.addrbtn{margin-left:6px;color:var(--c-q);border-color:#b9cde6;background:var(--c-q-soft);font-weight:700}
 .addrlink{font:inherit;font-size:14px;font-weight:700;color:var(--c-q);background:var(--c-q-soft);border:1px solid #b9cde6;border-radius:10px;padding:10px}
 #addrList li{grid-template-columns:72px 1fr}
-.calhint{margin:0 0 10px;padding:8px 12px;border-radius:10px;background:var(--grad-soft);color:var(--grad);font-size:13px;font-weight:700;text-align:center}
+.calhint{margin:0 0 8px;padding:8px 12px;border-radius:10px;background:var(--grad-soft);color:var(--grad);font-size:13px;font-weight:700;text-align:center}
 .wpbtn{grid-area:n;justify-self:start;align-self:center;font:inherit;font-size:12.5px;font-weight:700;color:var(--grad);background:var(--grad-soft);border:1px solid var(--grad);border-radius:999px;padding:5px 12px;cursor:pointer}
 .wprange{display:flex;gap:6px}
 .wprange label{flex:1;cursor:pointer}
@@ -817,7 +817,6 @@ body.wm-screen #printWm{display:grid}
       </section>
 
       <section class="panel">
-        <p class="calhint">표시된 일정을 누르면 더 많은 정보가 나와요</p>
         <div class="calhead">
           <h2 id="mTitle"></h2>
           <button type="button" class="wpbtn" id="wpOpen">배경화면 저장하기</button>
@@ -833,6 +832,7 @@ body.wm-screen #printWm{display:grid}
           </div>
         </div>
         <p class="calnote" id="calnote"></p>
+        <p class="calhint">표시된 일정을 누르면 더 많은 정보 확인 가능합니다</p>
         <div class="cal" id="cal"></div>
         <div class="regpick" id="gradInfo" hidden role="dialog" aria-modal="true" aria-labelledby="gradTitle">
           <div class="card">
