@@ -146,7 +146,9 @@ body{min-height:100vh;background-attachment:scroll}
 .aicap .qinfo.addrbtn{margin-left:6px;color:var(--c-q);border-color:#b9cde6;background:var(--c-q-soft);font-weight:700}
 .addrlink{font:inherit;font-size:14px;font-weight:700;color:var(--c-q);background:var(--c-q-soft);border:1px solid #b9cde6;border-radius:10px;padding:10px}
 #addrList li{grid-template-columns:72px 1fr}
+#enterPrompt .ephint{display:block;margin-top:4px;word-break:keep-all}
 .calhint{margin:0 0 8px;padding:8px 12px;border-radius:10px;background:var(--grad-soft);color:var(--grad);font-size:13px;font-weight:700;text-align:center}
+@media (max-width:380px){.calhint{font-size:12px;padding:8px 6px;letter-spacing:-.2px}}
 .wpbtn{grid-area:n;justify-self:start;align-self:center;font:inherit;font-size:12.5px;font-weight:700;color:var(--grad);background:var(--grad-soft);border:1px solid var(--grad);border-radius:999px;padding:5px 12px;cursor:pointer}
 .wprange{display:flex;gap:6px}
 .wprange label{flex:1;cursor:pointer}
@@ -750,7 +752,7 @@ body.wm-screen #printWm{display:grid}
             <div class="dplegend" id="dpLegend"><span><i class="k-a"></i>현역 입영</span><span><i class="k-b"></i>보충역 입영</span></div>
           </div>
           <p class="hint" id="enterHint"></p>
-          <p class="jobnote" id="enterPrompt">입영일을 선택하면 D-day, 달력, 편지 보내는 날, 주차별 훈련 일정이 나와요.</p>
+          <p class="jobnote" id="enterPrompt">입영일을 선택하면 D-day, 달력, 편지 보내는 날, 주차별 훈련 일정이 나와요.<span class="ephint">달력의 일정을 누르면 추가 정보와 관련 링크를 볼 수 있어요.</span></p>
           <label for="job" id="jobWrap"><span class="lblrow">보직(병과·특기)<button type="button" class="qinfo" data-open="jobWhat" aria-label="병과특기란?">병과특기란?</button></span>
             <select id="job"></select>
           </label>
@@ -832,7 +834,7 @@ body.wm-screen #printWm{display:grid}
           </div>
         </div>
         <p class="calnote" id="calnote"></p>
-        <p class="calhint">표시된 일정을 누르면 더 많은 정보 확인 가능합니다</p>
+        <p class="calhint">일정을 누르면 추가 정보와 관련 링크를 볼 수 있습니다</p>
         <div class="cal" id="cal"></div>
         <div class="regpick" id="gradInfo" hidden role="dialog" aria-modal="true" aria-labelledby="gradTitle">
           <div class="card">
